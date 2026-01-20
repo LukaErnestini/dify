@@ -2659,9 +2659,6 @@
     },
     "ts/no-explicit-any": {
       "count": 8
-    },
-    "unused-imports/no-unused-vars": {
-      "count": 1
     }
   },
   "app/components/share/text-generation/menu-dropdown.tsx": {
