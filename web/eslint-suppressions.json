@@ -644,6 +644,9 @@
     }
   },
   "app/components/apps/new-app-card.tsx": {
+    "react-hooks-extra/no-direct-set-state-in-use-effect": {
+      "count": 1
+    },
     "ts/no-explicit-any": {
       "count": 1
     }
@@ -736,6 +739,11 @@
   "app/components/base/button/sync-button.stories.tsx": {
     "no-console": {
       "count": 1
+    }
+  },
+  "app/components/base/carousel/index.tsx": {
+    "react-hooks-extra/no-direct-set-state-in-use-effect": {
+      "count": 3
     }
   },
   "app/components/base/chat/chat-with-history/chat-wrapper.tsx": {
@@ -858,7 +866,7 @@
       "count": 6
     },
     "ts/no-explicit-any": {
-      "count": 16
+      "count": 17
     }
   },
   "app/components/base/chat/embedded-chatbot/inputs-form/content.tsx": {
@@ -1948,6 +1956,16 @@
       "count": 1
     }
   },
+  "app/components/explore/banner/banner-item.tsx": {
+    "react-hooks-extra/no-direct-set-state-in-use-effect": {
+      "count": 3
+    }
+  },
+  "app/components/explore/banner/indicator-button.tsx": {
+    "react-hooks-extra/no-direct-set-state-in-use-effect": {
+      "count": 2
+    }
+  },
   "app/components/explore/create-app-modal/index.tsx": {
     "ts/no-explicit-any": {
       "count": 1
@@ -1966,9 +1984,40 @@
       "count": 1
     }
   },
+  "app/components/explore/sidebar/index.spec.tsx": {
+    "ts/no-explicit-any": {
+      "count": 1
+    }
+  },
   "app/components/explore/sidebar/index.tsx": {
     "ts/no-explicit-any": {
       "count": 1
+    },
+    "unused-imports/no-unused-vars": {
+      "count": 2
+    }
+  },
+  "app/components/explore/try-app/app/chat.tsx": {
+    "ts/no-explicit-any": {
+      "count": 1
+    }
+  },
+  "app/components/explore/try-app/app/text-generation.tsx": {
+    "ts/no-explicit-any": {
+      "count": 6
+    }
+  },
+  "app/components/explore/try-app/index.tsx": {
+    "style/multiline-ternary": {
+      "count": 2
+    }
+  },
+  "app/components/explore/try-app/preview/basic-app-preview.tsx": {
+    "style/multiline-ternary": {
+      "count": 2
+    },
+    "ts/no-explicit-any": {
+      "count": 12
     }
   },
   "app/components/goto-anything/actions/commands/command-bus.ts": {
@@ -2610,6 +2659,9 @@
     },
     "ts/no-explicit-any": {
       "count": 8
+    },
+    "unused-imports/no-unused-vars": {
+      "count": 1
     }
   },
   "app/components/share/text-generation/menu-dropdown.tsx": {
@@ -2651,6 +2703,11 @@
     },
     "ts/no-explicit-any": {
       "count": 8
+    }
+  },
+  "app/components/share/text-generation/types.ts": {
+    "ts/no-explicit-any": {
+      "count": 1
     }
   },
   "app/components/share/utils.ts": {
@@ -4258,11 +4315,6 @@
       "count": 1
     }
   },
-  "middleware.ts": {
-    "node/prefer-global/buffer": {
-      "count": 1
-    }
-  },
   "models/common.ts": {
     "ts/no-explicit-any": {
       "count": 3
@@ -4338,12 +4390,12 @@
   },
   "service/debug.ts": {
     "ts/no-explicit-any": {
-      "count": 7
+      "count": 6
     }
   },
   "service/explore.ts": {
     "ts/no-explicit-any": {
-      "count": 1
+      "count": 2
     }
   },
   "service/fetch.ts": {
@@ -4356,12 +4408,17 @@
   },
   "service/share.ts": {
     "ts/no-explicit-any": {
-      "count": 4
+      "count": 3
     }
   },
   "service/tools.ts": {
     "ts/no-explicit-any": {
       "count": 2
+    }
+  },
+  "service/try-app.ts": {
+    "ts/no-explicit-any": {
+      "count": 1
     }
   },
   "service/use-apps.ts": {
